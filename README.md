@@ -2,13 +2,15 @@
 
 **[ODSeven ODS197 クラシックUSBゲームパッド](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-5FT6)** をマクロパッドとして使うためのWindows用アプリです。ボタンや十字キーにキーボードとマウスの操作を割り当てられます。最大4台を同時に使えます。
 
-**[Windows x64 版をダウンロード](https://github.com/kentarourus/ods197-usb-macro-pad/releases/latest/download/USBMacroPad.exe)**　·　[リリース一覧](https://github.com/kentarourus/ods197-usb-macro-pad/releases)
+**本アプリは個人開発の非公式アプリです。** ODSevenおよび任天堂との提携・公認関係はありません。
+
+**[Windows x64 版をダウンロード（ZIP）](https://github.com/kentarourus/ods197-usb-macro-pad/releases/latest/download/USBMacroPad-win-x64.zip)**　·　[リリース一覧](https://github.com/kentarourus/ods197-usb-macro-pad/releases)
 
 ![2台接続時の全台表示。各コントローラーの右に入力状態と割り当てを表示します。](docs/preview.png)
 
 ## 使い方
 
-1. 書き込み可能なフォルダーに `USBMacroPad.exe` を保存し、起動します。インストールは不要です。
+1. ダウンロードしたZIPを書き込み可能なフォルダーに展開し、`USBMacroPad.exe` を起動します。インストールは不要です。
 2. 「全台表示」でコントローラーを押し、画面上で光るボタンを確認します。接続台数に応じて表示が切り替わります。
 3. 画面上のボタンをクリックすると「マクロ設定」が開きます。今の割り当てを置き換えるには「すべてクリア」を押します。
 4. キーやマウス操作を追加して「保存して適用」を押します。たとえばコピーなら Ctrl、C の順に追加します。
@@ -48,3 +50,7 @@ WindowsのPowerShellでリポジトリのルートを開き、次のコマンド
 ```
 
 テストでは実際のキー送信を無効にし、接続台数の変化、ボタンのクリック位置、台ごとの割り当て、切断と再接続、入力の読み取りが遅い場合の画面応答を確認します。
+
+## ライセンス
+
+ソースコードと実行ファイルは [MITライセンス](LICENSE) で配布しています。再配布の際は、著作権表示とライセンス文を添付してください。製品名は対応機種を示すために使用しています。
