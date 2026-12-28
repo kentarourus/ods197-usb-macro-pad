@@ -1,6 +1,6 @@
-# USB Macro Pad
+# USB Macro Pad（ODSeven ODS197向け）
 
-USBゲームパッドをWindows用のマクロパッドとして使える日本語アプリです。ボタンや十字キーにキーボードとマウスの操作を割り当てられます。最大4台を同時に使えます。
+**[ODSeven ODS197 クラシックUSBゲームパッド](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-5FT6)** をマクロパッドとして使うためのWindows用アプリです。ボタンや十字キーにキーボードとマウスの操作を割り当てられます。最大4台を同時に使えます。
 
 **[Windows x64 版をダウンロード](https://github.com/kentarourus/usb-macro-pad/releases/latest/download/USBMacroPad.exe)**　·　[リリース一覧](https://github.com/kentarourus/usb-macro-pad/releases)
 
